@@ -74,7 +74,7 @@ export default function Home() {
         <button className="ghost" onClick={signOut}>Sign out</button>
       </header>
       <section className="grid">
-        <div className="card"><small>Total notes</small><b>{notes.length}</b></div>
+        <div className="card"><small>My notes</small><b>{notes.length}</b></div>
         <div className="card"><small>Added today</small><b>{today}</b></div>
       </section>
       <form className="row" action={addNote}>
